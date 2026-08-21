@@ -1,0 +1,8 @@
+.env
+*.log
+grafana/data/
+prometheus/data/
+alertmanager/data/
+.vscode/
+.idea/
+.DS_Store
